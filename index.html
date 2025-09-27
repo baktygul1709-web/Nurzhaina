@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <title>Кардиомиоциттер моделі</title>
+  <style>
+    /* Фон */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: linear-gradient(-45deg, #3ca55c, #b5ac49, #4caf50, #1d976c);
+      background-size: 400% 400%;
+      animation: gradient 12s ease infinite;
+      color: #fff;
+    }
+    @keyframes gradient {
+      0% {background-position: 0% 50%;}
+      50% {background-position: 100% 50%;}
+      100% {background-position: 0% 50%;}
+    }
+
+    h1 {
+      text-align: center;
+      padding: 20px;
+      text-shadow: 0 0 10px rgba(0,0,0,0.6);
+    }
+
+    .cards {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 20px;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 15px;
+      box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+      padding: 20px;
+      width: 320px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 12px 40px rgba(0,0,0,0.4);
+    }
+    .card h2 {
+      text-align: center;
+      margin-bottom: 10px;
+      color: #ffe082;
+    }
+    .card p {
+      font-size: 14px;
+      line-height: 1.5;
+    }
+
+    table {
+      width: 90%;
+      margin: 40px auto;
+      border-collapse: collapse;
+      background: rgba(255,255,255,0.1);
+      backdrop-filter: blur(10px);
+      border-radius: 10px;
+      overflow: hidden;
+    }
+    table th, table td {
+      border: 1px solid rgba(255,255,255,0.3);
+      padding: 12px;
+      text-align: center;
+      font-size: 14px;
+    }
+    table th {
+      background: rgba(0,0,0,0.3);
+      color: #ffd54f;
+    }
+    table tr:hover {
+      background: rgba(255,255,255,0.1);
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Кардиомиоциттер моделі</h1>
+
+  <div class="cards">
+    <!-- Атриалды -->
+    <div class="card">
+      <h2>Атриалды кардиомиоцит</h2>
+      <p><b>Гистологиясы:</b> Жіңішке, қысқа талшықтар. Гранулаларында натрийуретикалық пептид бар.</p>
+      <p><b>Қызметі:</b> Жүрекшелердің жиырылуы, жүрекке түскен қан көлемін реттеу.</p>
+      <p><b>Ерекшелігі:</b> Жиырылу күші қарыншаға қарағанда әлсіз. Гормон бөледі (АНП).</p>
+      <p><b>Физиологиясы:</b> Қысқа әрекет потенциалы, аз күшті жиырылу.</p>
+    </div>
+
+    <!-- Вентрикулярлы -->
+    <div class="card">
+      <h2>Вентрикулярлы кардиомиоцит</h2>
+      <p><b>Гистологиясы:</b> Ұзын, қалың талшықтар, миофибриллаларға бай, Т-жүйе жақсы дамыған.</p>
+      <p><b>Қызметі:</b> Қан айдау үшін негізгі күш береді.</p>
+      <p><b>Ерекшелігі:</b> Жиырылу күші ең жоғары, митохондрия көп.</p>
+      <p><b>Физиологиясы:</b> Ұзақ әрекет потенциалы, күшті жиырылу.</p>
+    </div>
+
+    <!-- Пейсмекер -->
+    <div class="card">
+      <h2>Пейсмекер жасуша</h2>
+      <p><b>Гистологиясы:</b> Ұсақ, миофибриллалары аз, байланыс кешендері жақсы дамыған.</p>
+      <p><b>Қызметі:</b> Жүрек ритмін автоматты түрде қалыптастыру.</p>
+      <p><b>Ерекшелігі:</b> Автоматия қасиеті бар, мембраналық потенциалы тұрақсыз.</p>
+      <p><b>Физиологиясы:</b> Әрекет потенциалы баяу, бірақ ырғақты.</p>
+    </div>
+  </div>
+
+  <!-- Салыстырмалы кесте -->
+  <table>
+    <tr>
+      <th>Түрі</th>
+      <th>Гистологиясы</th>
+      <th>Қызметі</th>
+      <th>Ерекшелігі</th>
+      <th>Физиологиясы</th>
+    </tr>
+    <tr>
+      <td>Атриалды</td>
+      <td>Қысқа талшықтар, АНП грануласы</td>
+      <td>Жүрекшелерді жиыру</td>
+      <td>Гормон бөледі</td>
+      <td>Қысқа әрекет потенциалы</td>
+    </tr>
+    <tr>
+      <td>Вентрикулярлы</td>
+      <td>Ұзын, қалың талшықтар, көп миофибрилла</td>
+      <td>Қанды айдау</td>
+      <td>Күшті жиырылу</td>
+      <td>Ұзақ әрекет потенциалы</td>
+    </tr>
+    <tr>
+      <td>Пейсмекер</td>
+      <td>Ұсақ, миофибрилла аз</td>
+      <td>Ырғақ тудыру</td>
+      <td>Автоматия</td>
+      <td>Баяу, ырғақты әрекет потенциалы</td>
+    </tr>
+  </table>
+
+</body>
+</html>
